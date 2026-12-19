@@ -6,5 +6,15 @@ coverage/
 *.log
 .env*
 !.env.example
-paraplanning-*.json
 
+# AI Studio internal workspace files & chat uploads
+.aistudio/
+metadata.json
+public/assets/aistudio/
+*-SKILL.md
+*SKILL.md
+*skill.md
+
+# Local trainee data backups / sync files & exported drafts (never commit)
+paraplanning-*.json
+*.eml

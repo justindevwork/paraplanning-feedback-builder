@@ -1,6 +1,0 @@
-{
-  "name": "Paraplanning Weekly Progress Builder",
-  "description": "Generate diplomatic, Outlook and Gmail-ready weekly paraplanning trainee progress emails with DOCX comment extraction, rule-based rubrics, and rolling 4-week memory.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
